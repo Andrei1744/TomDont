@@ -18,7 +18,7 @@
 
 ## 📖 About
 
-**TomDont** is an unofficial homebrew collection, custom menu interface, and payload project built for TomTom navigation units (specifically targeting Carminat TomTom hardware). The goal is to unlock the device's potential beyond standard GPS navigation—enabling custom menus, utilities, and homebrew games.
+**TomDont** is an unofficial homebrew collection, custom menu interface, and payload project built for TomTom navigation units (specifically targeting Carminat TomTom hardware). The goal is to unlock the device's potential beyond standard GPS navigation, enabling custom menus, utilities, and homebrew games.
 
 ### Planned Features
 - [ ] Custom homebrew launcher & menu UI
